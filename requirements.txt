@@ -1,0 +1,8 @@
+# torch comes preinstalled in the SageMaker conda_pytorch kernel (do not reinstall it here).
+transformers==4.46.3
+bm25s==0.2.6
+PyStemmer==2.2.0.3
+numpy
+scikit-learn
+matplotlib
+tqdm

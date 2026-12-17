@@ -1,0 +1,8 @@
+outputs/
+hf/
+hf_cache/
+__pycache__/
+.ipynb_checkpoints/
+project_release/
+*.pdf
+_archive_before_cleanup.zip
