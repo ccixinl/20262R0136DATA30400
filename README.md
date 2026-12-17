@@ -203,7 +203,7 @@ Bar for a change: +1%p held out, decided before the run.
 | Gate on the channel: a channel product goes first only if its similarity is ≥ τ = 9 (`..._k3_rr0.25_g9.csv`) | Kaggle 0.7702 vs 0.7759 |
 | TF-IDF score added after the cross-encoder (`src/lexical_stage.py`, notebook section 2b) | Val 0.6905 → 0.6975; cross-fitted gain +0.6%p (95% interval −0.2 to +1.45). The same TF-IDF before the cross-encoder (stage 1b) gave +2.3%p re-ranked and +1.3%p final on Kaggle. |
 | Telling known from unknown queries by their best review match (skip the channel, move labeled candidates) | +0.40%p ± 0.39 in the simulation. A known query whose best match is wrong looks like an unknown one (AUC 0.47). |
-| Self-training the cross-encoder on confident test predictions | Only 1,847 predictions of unlabeled products reached 85% precision, fewer than the 3,000 required. |
+| Self-training the cross-encoder on confident test predictions | Fewer than 1,850 predictions of unlabeled products reached 85% simulated precision (3,000 required). |
 
 **First attempt (e5 encoder), no gain or within noise:**
 - candidates and losses: BM25 + RRF candidates; pairwise / pointwise learning-to-rank losses; top-100 candidates; 15 negatives;
